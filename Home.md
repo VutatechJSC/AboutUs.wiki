@@ -37,5 +37,5 @@ Are you interested in Blockchain and want to apply this technology to your busin
 Hotline: 0254.627.5555
 Website: vutatech.vn
 Office 1: 102A Lê Hồng Phong Street, 4 Ward, Vũng Tàu City
-Office 2: 33 Thép Mới Street, 12 Ward , Tân Bình Dicstrict, Hochiminh City
-Office 3: 685 Ngô Quyền Street, An Hải Bắc Ward, Sơn Trà Dicstrict, Đà Nẵng City
+Office 2: 33 Thép Mới Street, 12 Ward , Tân Bình District, Hochiminh City
+Office 3: 685 Ngô Quyền Street, An Hải Bắc Ward, Sơn Trà District, Đà Nẵng City
